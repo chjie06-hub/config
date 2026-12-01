@@ -1,0 +1,104 @@
+[custom]
+
+;设置规则标志位
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.yaml
+;ruleset=  全球直连,https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Download/Download.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.yaml
+ruleset=  YouTube,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml
+ruleset=  Netflix,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml
+;ruleset=  DisneyPlus,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml
+ruleset=  Spotify,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
+ruleset=  Telegram,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
+ruleset=  Twitter,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
+ruleset=  Instagram,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml
+ruleset=  Facebook,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml
+ruleset=  Line,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml
+ruleset=  LineTV,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/LineTV/LineTV.yaml
+ruleset=  Samsung,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Samsung/Samsung.yaml
+ruleset=  GoogleCN,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+ruleset=  GoogleFCM,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleFCM/GoogleFCM.yaml
+ruleset=  Google,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
+ruleset=  OneDrive,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml
+ruleset=  GitHub,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml
+ruleset=  Copilot,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml
+ruleset=  Microsoft,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
+ruleset=  AppleMusic,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml
+ruleset=  Apple,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml
+ruleset=  Speedtest,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.yaml
+ruleset=  Autodesk,clash-classic:https://raw.githubusercontent.com/LyndonWu233/Autodesk/main/Autodesk.yaml
+ruleset=  OpenAI,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
+ruleset=  PayPal,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PayPal/PayPal.yaml
+ruleset=  Nvidia,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nvidia/Nvidia.yaml
+ruleset=  Accuweather,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Accuweather/Accuweather.yaml
+ruleset=  国外媒体,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml
+ruleset=  国外流量,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy.yaml
+;ruleset=  国外流量,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/rule/Custom_Proxy.list
+ruleset=  游戏平台,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.yaml
+ruleset=  全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+ruleset=  全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+ruleset=  全球直连,https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/ChinaIp.list
+ruleset=  全球直连,https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/ChinaIpV6.list
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP.yaml
+ruleset=  全球直连,clash-domain:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP_Domain.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/China/China.yaml
+ruleset=  全球直连,clash-domain:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/China/China_Domain.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPsBGP/ChinaIPsBGP_Classical.yaml
+;ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical_No_IPv6.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_Classical.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
+ruleset=  全球直连,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GovCN/GovCN.yaml
+;ruleset=  全球直连,[]GEOIP,CN
+ruleset=  全球直连,[]GEOSITE,category-public-tracker
+ruleset=  全球直连,[]GEOIP,LAN,no-resolve
+ruleset=  全球直连,[]GEOIP,CN,no-resolve
+ruleset=  漏网之鱼,[]FINAL
+;设置规则标志位
+
+
+;设置分组标志位
+custom_proxy_group= 节点选择`select`[]DIRECT`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= 香港节点`select`港|HK|Hong Kong
+custom_proxy_group= 台湾节点`select`台|新北|彰化|TW|Taiwan
+custom_proxy_group= 新加坡节点`select`新加|狮城|SG|Singapore
+custom_proxy_group= 美国节点`select`美国|美|US|USA|United States|America
+custom_proxy_group= 全球直连`select`[]DIRECT
+custom_proxy_group= YouTube`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Netflix`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+;custom_proxy_group= DisneyPlus`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Spotify`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Telegram`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Twitter`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Instagram`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Facebook`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Line`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= LineTV`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Samsung`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= GoogleCN`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= GoogleFCM`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Google`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= OneDrive`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= GitHub`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Microsoft`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= AppleMusic`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Apple`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= 游戏平台`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Speedtest`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Autodesk`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= OpenAI`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Copilot`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= PayPal`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Nvidia`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Accuweather`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= Magpie`select`[]DIRECT`港|HK|Hong Kong`台|新北|彰化|TW|Taiwan
+custom_proxy_group= Emby`select`[]DIRECT`[]香港节点`[]台湾节点
+custom_proxy_group= 国外媒体`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+custom_proxy_group= 国外流量`select`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*`[]DIRECT
+custom_proxy_group= 漏网之鱼`select`[]DIRECT`[]节点选择`[]香港节点`[]台湾节点`[]新加坡节点`[]美国节点`.*
+;设置分组标志位
+
+enable_rule_generator=true
+overwrite_original_rules=true
+
+;luck
